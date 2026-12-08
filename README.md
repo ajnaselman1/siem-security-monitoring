@@ -1,4 +1,12 @@
+## Screenshots & Evidence
 
+- SIEM Security Alert
+- Automated Security Report
+- Suspicious IP Detection
+
+## Project Status
+
+Successfully implemented and tested using simulated authentication logs.
 # SIEM Security Monitoring System
 
 ## Project Overview
@@ -29,3 +37,12 @@ The project uses simulated authentication log entries to test security detection
 
 ## Author
 Ajna Selman
+## Screenshots & Evidence
+
+- SIEM Security Alert
+- Automated Security Report
+- Suspicious IP Detection
+
+## Project Status
+
+Successfully implemented and tested using simulated authentication logs.
