@@ -1,0 +1,9 @@
+===== SIEM SECURITY REPORT =====
+Date: 2026-12-08 19:07:08.762024
+Total failed login attempts: 3
+
+IP ADDRESS ANALYSIS:
+IP: 192.168.1.50 | Attempts: 3
+SECURITY ALERT: Suspicious activity from 192.168.1.50!
+
+===== SCAN COMPLETE =====
